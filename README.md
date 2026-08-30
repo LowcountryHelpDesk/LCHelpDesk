@@ -57,4 +57,4 @@ Then add this to `styles.css`:
 ## Contact information currently included
 
 - Phone: 843-900-1255
-- Email: Support@LCHelpdesk.com
+- Email: Support@LCHelpDesk.com
