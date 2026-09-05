@@ -57,4 +57,16 @@ Then add this to `styles.css`:
 ## Contact information currently included
 
 - Phone: 843-900-1255
-- Email: Support@LCHelpDesk.com
+- Email: Support@LCHelpdesk.com
+
+
+## Pricing page
+
+The site now includes:
+
+- `pricing.html` - customer-friendly pricing page
+- `assets/Lowcountry-Help-Desk-Service-Pricing-Guide.pdf` - original two-page branded pricing guide
+
+The top navigation includes a **Pricing** link. The pricing page includes both the residential/home-office rates and small-business rates, plus buttons to view or download the PDF.
+
+- `CNAME` - keeps the GitHub Pages custom domain set to `LCHelpDesk.com`
